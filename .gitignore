@@ -1,0 +1,25 @@
+# Environment
+.env
+
+# Flutter
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/pubspec.lock
+
+# Java/Maven
+backend/target/
+backend/.mvn/
+backend/*.iml
+backend/.idea/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
