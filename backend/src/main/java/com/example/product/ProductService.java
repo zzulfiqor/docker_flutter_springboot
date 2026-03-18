@@ -34,7 +34,7 @@ public class ProductService {
     }
 
     public void delete(Long id) {
-        if (!repo.existsById(id)) throw new ProductNotFoundException(id);
+        findById(id); // throws ProductNotFoundException if not found — one DB call, no race window
         repo.deleteById(id);
     }
 }

@@ -68,14 +68,15 @@ class ProductServiceTest {
 
     @Test
     void delete_existingId_deletesProduct() {
-        when(repo.existsById(1L)).thenReturn(true);
+        var p = new Product("Widget", new BigDecimal("9.99"), 10);
+        when(repo.findById(1L)).thenReturn(Optional.of(p));
         service.delete(1L);
         verify(repo).deleteById(1L);
     }
 
     @Test
     void delete_missingId_throwsException() {
-        when(repo.existsById(99L)).thenReturn(false);
+        when(repo.findById(99L)).thenReturn(Optional.empty());
         assertThatThrownBy(() -> service.delete(99L))
             .isInstanceOf(ProductNotFoundException.class);
     }
