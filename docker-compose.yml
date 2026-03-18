@@ -25,7 +25,7 @@ services:
       retries: 10
       start_period: 45s
     ports:
-      - "8080:8080"
+      - "8181:8080"
     networks: [app-network]
 
   frontend:

@@ -4,7 +4,7 @@ WORKDIR /app
 COPY pubspec.yaml .
 RUN flutter pub get
 COPY . .
-RUN flutter build web --release --dart-define=API_BASE_URL=http://localhost:8080
+RUN flutter build web --release --dart-define=API_BASE_URL=http://localhost:8181
 
 # Stage 2: Serve with Node.js
 FROM node:18-alpine
