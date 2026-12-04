@@ -1,6 +1,12 @@
 # Dockerized Flutter Web + Spring Boot + PostgreSQL
 
-Demo project CRUD Product dengan setup Docker lengkap. Satu command langsung jalan semua service.
+Demo CRUD produk dengan Flutter Web, REST API Spring Boot, dan PostgreSQL. Docker Compose menjalankan frontend, backend, dan database untuk pengembangan lokal.
+
+## Demo
+
+![Demo API Product CRUD: create, read, update, delete, lalu verifikasi daftar kosong](docs/product-crud-api.gif)
+
+Animasi ini menampilkan respons nyata dari Spring Boot dan PostgreSQL dengan data contoh. Untuk mencoba antarmuka Flutter Web, ikuti [Cara Menjalankan](#cara-menjalankan).
 
 ## Stack
 
@@ -22,7 +28,7 @@ Demo project CRUD Product dengan setup Docker lengkap. Satu command langsung jal
 ### Clone & Run
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/zzulfiqor/docker_flutter_springboot.git
 cd docker_flutter_springboot
 ```
 
